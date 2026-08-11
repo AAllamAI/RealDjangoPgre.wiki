@@ -1,5 +1,24 @@
-# Command 1
+### Command 1
 ssh -T git@github.com
 
-# Result
+### Result
 git@github.com: Permission denied (publickey).
+
+//This means there is a problem in authentication key, so we will check the existing keys on our device by using command 2
+
+### Command 2
+ls ~/.ssh
+
+Result
+    Directory: C:\Users\DELL\.ssh
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----         8/11/2026  11:51 AM             92 known_hosts
+
+//Once there is no keys on, so it means the key location is changed and we need to create a new one
+
+### Command 3.1
+//Create a key
+ssh-keygen -t ed25519 -C "your_email@example.com"
