@@ -30,8 +30,14 @@ ssh-keygen -t ed25519 -C "your_email@example.com" <br>
 //Run Agent and add a key <br>
 //In bash we used eval command <br>
 eval $(ssh-agent -s)
+<br>//Run and activate <br>
 ssh-add ~/.ssh/id_ed25519
 <br> //In powershell extra command which is activate ssh agent <br>
 Get-Service ssh-agent | Set-Service -StartupType Manual
 <br>
 Start-Service ssh-agent
+<br>
+//test its running <br>
+Get-Service ssh-agent
+<br>
+ssh-add ~/.ssh/id_ed25519
