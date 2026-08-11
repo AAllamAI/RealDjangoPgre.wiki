@@ -21,4 +21,6 @@ Mode                 LastWriteTime         Length Name
 
 ### Command 3.1
 //Create a key <br>
-ssh-keygen -t ed25519 -C "your_email@example.com"
+ssh-keygen -t ed25519 -C "your_email@example.com" <br>
+اضغط Enter على "Enter file in which to save the key" (يحفظه في المكان الافتراضي) <br>
+اضغط Enter مرتين تانيين لو مش عايز passphrase (أو حط واحدة لو حابب أمان زيادة)
