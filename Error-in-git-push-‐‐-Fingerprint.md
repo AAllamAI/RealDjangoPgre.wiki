@@ -40,4 +40,7 @@ Start-Service ssh-agent
 //test its running <br>
 Get-Service ssh-agent
 <br>
+//Run and activate <br>
 ssh-add ~/.ssh/id_ed25519
+<br> //OR use the complete path command for run and activate <br>
+ssh-add "$env:USERPROFILE\.ssh\id_ed25519"
