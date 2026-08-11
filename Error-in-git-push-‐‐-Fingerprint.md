@@ -23,4 +23,5 @@ Mode                 LastWriteTime         Length Name
 //Create a key <br>
 ssh-keygen -t ed25519 -C "your_email@example.com" <br>
 اضغط Enter على "Enter file in which to save the key" (يحفظه في المكان الافتراضي) <br>
-اضغط Enter مرتين تانيين لو مش عايز passphrase (أو حط واحدة لو حابب أمان زيادة)
+اضغط Enter مرتين تانيين لو مش عايز passphrase (أو حط واحدة لو حابب أمان زيادة)<br>
+// Multiline in powershell ` and ctrl+z to undo
