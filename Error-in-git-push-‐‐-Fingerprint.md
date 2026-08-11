@@ -28,9 +28,9 @@ ssh-keygen -t ed25519 -C "your_email@example.com" <br>
 
 ### command 3.2
 //Run Agent and add a key <br>
-//In bash we used eval command <br>
+//In bash we used eval command to run agent <br>
 eval $(ssh-agent -s)
-<br>//Run and activate <br>
+<br>//Activate <br>
 ssh-add ~/.ssh/id_ed25519
 <br> //In powershell extra command which is activate ssh agent <br>
 Get-Service ssh-agent | Set-Service -StartupType Manual
@@ -40,7 +40,7 @@ Start-Service ssh-agent
 //test its running <br>
 Get-Service ssh-agent
 <br>
-//Run and activate <br>
+//Activate <br>
 ssh-add ~/.ssh/id_ed25519
 <br> //OR use the complete path command for run and activate <br>
 ssh-add "$env:USERPROFILE\.ssh\id_ed25519"
@@ -52,6 +52,6 @@ cat ~/.ssh/id_ed25519.pub
 ### Command 3.4
 //Add it to github -> settings -> Keys -> ssh secret
 
-Command 3.5
+### Command 3.5
 //Test the connection <br>
 ssh -T git@github.com
