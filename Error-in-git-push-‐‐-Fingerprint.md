@@ -25,3 +25,13 @@ ssh-keygen -t ed25519 -C "your_email@example.com" <br>
 اضغط Enter على "Enter file in which to save the key" (يحفظه في المكان الافتراضي) <br>
 اضغط Enter مرتين تانيين لو مش عايز passphrase (أو حط واحدة لو حابب أمان زيادة)<br>
 // Multiline in powershell ` and ctrl+z to undo
+
+### command 3.2
+//Run Agent and add a key <br>
+//In bash we used eval command <br>
+eval $(ssh-agent -s)
+ssh-add ~/.ssh/id_ed25519
+<br> //In powershell extra command which is activate ssh agent <br>
+Get-Service ssh-agent | Set-Service -StartupType Manual
+<br>
+Start-Service ssh-agent
