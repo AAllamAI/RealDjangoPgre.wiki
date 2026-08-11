@@ -45,9 +45,13 @@ ssh-add ~/.ssh/id_ed25519
 <br> //OR use the complete path command for run and activate <br>
 ssh-add "$env:USERPROFILE\.ssh\id_ed25519"
 
-Command 3.3
+### Command 3.3
 //show the key to copy it<br>
 cat ~/.ssh/id_ed25519.pub
 
-Command 3.4
+### Command 3.4
 //Add it to github -> settings -> Keys -> ssh secret
+
+Command 3.5
+//Test the connection <br>
+ssh -T git@github.com
